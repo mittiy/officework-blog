@@ -28,6 +28,8 @@ function formatDate(dateStr: string): string {
 export default async function HomePage() {
   const allPosts = await getAllPosts();
   const latestPosts = allPosts.slice(0, 7);
+  // 静的サイトなので判定はビルド時。毎週の自動デプロイで期間外になれば自然に消える
+  const showDecemberFeature = Date.now() < Date.parse("2027-01-11T00:00:00+09:00");
 
   return (
     <>
@@ -62,8 +64,33 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {showDecemberFeature && (
+        <section className="max-w-5xl mx-auto px-4 pt-10">
+          <Link
+            href="/tokushu/2026-12"
+            className="group flex flex-col sm:flex-row sm:items-center gap-4 rounded-xl bg-gradient-to-r from-sky-600 to-indigo-600 p-6 text-white shadow-lg hover:shadow-xl hover:from-sky-700 hover:to-indigo-700 transition-all"
+          >
+            <div className="text-4xl">❄️</div>
+            <div className="flex-1 min-w-0">
+              <div className="inline-flex items-center text-[11px] font-bold bg-white/20 rounded-full px-2.5 py-0.5 mb-1.5">
+                季節の特集
+              </div>
+              <h2 className="font-bold text-lg mb-1">
+                【2026年12月】年末年始の準備特集
+              </h2>
+              <p className="text-sm text-sky-100 leading-relaxed">
+                体調管理、年末年始のシフトと休業、請求と確定申告、年明けの転職準備まで。3職種の「12月にやること」を時期別にまとめました。
+              </p>
+            </div>
+            <span className="flex-shrink-0 inline-flex items-center justify-center px-5 py-2.5 bg-white text-indigo-700 font-bold rounded-full text-sm shadow group-hover:bg-sky-50 transition-colors">
+              特集を見る →
+            </span>
+          </Link>
+        </section>
+      )}
+
       {/* Resume builder banner */}
-      <section className="max-w-5xl mx-auto px-4 pt-10">
+      <section className={`max-w-5xl mx-auto px-4 ${showDecemberFeature ? "pt-6" : "pt-10"}`}>
         <Link
           href="/resume"
           className="group flex flex-col sm:flex-row sm:items-center gap-4 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 p-6 text-white shadow-lg hover:shadow-xl hover:from-indigo-700 hover:to-violet-700 transition-all"
