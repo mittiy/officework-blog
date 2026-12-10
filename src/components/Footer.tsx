@@ -83,6 +83,14 @@ export default function Footer() {
                   履歴書かんたん作成
                 </Link>
               </li>
+              <li>
+                <Link
+                  href="/shikaku"
+                  className="text-sm text-gray-400 hover:text-indigo-400 transition-colors"
+                >
+                  資格ガイド(費用と年収の目安)
+                </Link>
+              </li>
             </ul>
           </div>
         </div>
