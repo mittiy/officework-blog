@@ -85,6 +85,24 @@ const PHASES: Phase[] = [
     links: [
       {
         category: "callcenter",
+        slug: "callcenter-nenmatsu-tanki-baito",
+        title: "年末年始の短期バイトの探し方。12月下旬からでも間に合う仕事",
+        isNew: true,
+      },
+      {
+        category: "callcenter",
+        slug: "callcenter-nenmatsu-koe-denai",
+        title: "年末年始に声が出ないとき。休む連絡の文例と病院の探し方",
+        isNew: true,
+      },
+      {
+        category: "secretary",
+        slug: "secretary-nenmatsu-zaitaku-shigoto",
+        title: "年末年始に在宅でできる仕事の探し方と副業トラブルの避け方",
+        isNew: true,
+      },
+      {
+        category: "callcenter",
         slug: "callcenter-nenmatsu-shift",
         title: "年末年始のシフト希望の出し方と交渉のコツ",
       },
@@ -122,6 +140,18 @@ const PHASES: Phase[] = [
     title: "新しい年のスタートを準備する",
     desc: "冬のボーナス後の転職、新年の投稿、1月からの在宅デビュー。年が明けてから動き出す人も、準備は12月のうちに進められます。",
     links: [
+      {
+        category: "callcenter",
+        slug: "callcenter-shigoto-hajime-tsurai",
+        title: "仕事始めに行きたくないときの対処法",
+        isNew: true,
+      },
+      {
+        category: "sns",
+        slug: "sns-fuyuyasumi-7days",
+        title: "冬休みの7日間でSNS運用代行の準備をする学習プラン",
+        isNew: true,
+      },
       {
         category: "callcenter",
         slug: "callcenter-fuyu-bonus-tensyoku",

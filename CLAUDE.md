@@ -35,9 +35,13 @@ tensyoku-blog(genba-tensyoku.com)と同じ構成だが、記事管理はロー�
 - 元画像から作る場合はsharpで `resize(1200, 675, { fit: "cover" })` + `jpeg({ quality: 80 })`
 - 画像生成AIが使えないときは `node scripts/make-svg-thumb.mjs <id> <category> "<1行目>" "<2行目>" "<サブ>" "<チップ1>" "<チップ2>" "<チップ3>"` で同じデザインの代替サムネを作れる(アイコンは図形で描画。sharpはカラー絵文字を描けない)
 
+## 関連記事
+
+- 記事の下の「あわせて読みたい記事」は src/lib/related.ts がビルド時に自動で選ぶ(同カテゴリ・タグ・タイトルの語の重なり)。本文ですでにリンクしている記事は除き、どの記事にも最低1本は他の記事からのリンクが付く
+
 ## 週次の自動記事追加
 
-- デスクトップアプリのスケジュールタスク `officework-blog-weekly-articles`(毎週月曜10時)が、時期ネタ込みで3本(各カテゴリ1本)をサムネ付きで公開する。手順書は `~/.claude/scheduled-tasks/officework-blog-weekly-articles/SKILL.md`
+- デスクトップアプリのスケジュールタスク `officework-blog-weekly-articles`(毎週月曜10時)が、検索される悩み記事2本(callcenter・secretary)+Instagramのニュース1本(sns)をサムネ付きで公開する(2026-12-23に配分を変更)。手順書は `~/.claude/scheduled-tasks/officework-blog-weekly-articles/SKILL.md`
 
 ## 運用
 

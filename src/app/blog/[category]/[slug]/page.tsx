@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import XFollow from "@/components/XFollow";
+import RelatedPosts from "@/components/RelatedPosts";
 import ShikakuBox from "@/components/ShikakuBox";
 import { getAllPosts, getPostById } from "@/lib/posts";
 import { getThumbPath } from "@/lib/thumbs";
@@ -100,6 +101,8 @@ export default async function BlogPostPage({ params }: Props) {
         className="prose-content"
         dangerouslySetInnerHTML={{ __html: post.content }}
       />
+
+      <RelatedPosts post={post} />
 
       <ShikakuBox category={post.category} />
 
