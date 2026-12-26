@@ -22,7 +22,7 @@ export default function HomeHero() {
           width={1536}
           height={600}
           fetchPriority="high"
-          className="block w-full h-[200px] sm:h-[340px] object-cover object-[58%_30%] lg:object-[60%_30%] lg:absolute lg:inset-y-0 lg:right-0 lg:h-full lg:w-[39%]"
+          className="block w-full h-[200px] sm:h-[340px] object-cover object-[58%_30%] lg:object-[60%_12%] lg:absolute lg:inset-y-0 lg:right-0 lg:h-full lg:w-[39%]"
         />
       </picture>
 
